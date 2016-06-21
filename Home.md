@@ -1,4 +1,11 @@
+An dieser Stelle möchte ich gerne den gelernten Inhalt zum besseren Verständnis und zum Nachlesen bereitstellen. Jeder ist herzlich eingeladen Inhalte zu ergänzen, verbessern und zu erstellen.
+
+Grundsätzlich wollen wir mit dem `dh-clickdummy` lernen wie wir `git` zur Versionierung unserer Änderungen benutzen und wie wir ein erste statische Webseite mit Hilfe von HTML und CSS erstellen können. `git` wird hierbei eine entscheidende Rolle spielen, damit wir gemeinsam und sauber arbeiten können.
+
+##Inhaltsverzeichnis
+
 1. [`git` Workflow einrichten](https://github.com/kaete-hamburger/dh-clickdummy/wiki/Den-git-Workflow-einrichten) 
 2. [Allgemeines zur Versionierung mit `git`](#) 
 3. [Erste Änderungen hochladen](#) 
 4. [Branches](#) 
+5. [Alle `git` Befehle im Überblick](#) 
