@@ -9,3 +9,4 @@ Grundsätzlich wollen wir mit dem `dh-clickdummy` lernen wie wir `git` zur Versi
 3. [Erste Änderungen hochladen mit `git`](https://github.com/kaete-hamburger/dh-clickdummy/wiki/3.-Erste-%C3%84nderungen-hochladen-mit-git) 
 4. [Branches](https://github.com/kaete-hamburger/dh-clickdummy/wiki/4.-Branches) 
 5. [Alle `git` Befehle im Überblick](https://github.com/kaete-hamburger/dh-clickdummy/wiki/5.-Alle-git-Befehle-im-%C3%9Cberblick) 
+6. [HTML Baukasten](https://github.com/kaete-hamburger/dh-clickdummy/wiki/6.-HTML-Baukasten)
