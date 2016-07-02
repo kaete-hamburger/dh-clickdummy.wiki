@@ -11,5 +11,5 @@ Grundsätzlich wollen wir mit dem `dh-clickdummy` lernen wie wir `git` zur Versi
 5. [Alle `git` Befehle im Überblick](https://github.com/kaete-hamburger/dh-clickdummy/wiki/5.-Alle-git-Befehle-im-%C3%9Cberblick) 
 6. [HTML Baukasten](https://github.com/kaete-hamburger/dh-clickdummy/wiki/6.-HTML-Baukasten)
 7. [CSS-Selektoren](https://github.com/kaete-hamburger/dh-clickdummy/wiki/7.-CSS-Selektoren)
-8. [Vordefinierte HTML Elemente](https://github.com/kaete-hamburger/dh-clickdummy/wiki/6.-HTML-Baukasten)
+8. [Vorformatierte HTML Elemente](https://github.com/kaete-hamburger/dh-clickdummy/wiki/8.-Vorformatierte-Elemente)
 
